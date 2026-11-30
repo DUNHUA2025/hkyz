@@ -443,6 +443,55 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
 .drawer-panel a{padding:13px 4px;border-bottom:1px solid var(--line);font-size:15px;letter-spacing:.04em}
 .drawer-panel .btn{margin-top:16px}
 
+/* ---------- 服務卡專屬 CTA ---------- */
+.svc-cta{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:16px}
+.svc-link{margin-top:0}
+.svc-wa{font-size:12.5px;color:var(--wa);font-weight:500;display:inline-flex;align-items:center;gap:5px;border-bottom:1px solid rgba(31,168,85,.28);padding-bottom:1px;transition:color .25s,border-color .25s}
+.svc-wa::after{content:"↗";font-size:11px}
+.svc-wa:hover{color:#16803f;border-color:rgba(31,168,85,.55)}
+
+/* ---------- 補充資料摺疊 ---------- */
+.form-more{border-top:1px dashed var(--line);margin:16px 0 8px;padding-top:16px}
+.form-more summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:13px 15px;transition:border-color .25s,background .25s}
+.form-more summary::-webkit-details-marker{display:none}
+.form-more summary b{font-size:13px;letter-spacing:.04em;color:var(--ink);font-weight:600;font-family:var(--serif)}
+.form-more summary span{flex:1;font-size:11.5px;color:var(--muted);font-weight:300;line-height:1.5}
+.form-more summary i{flex:0 0 auto;width:22px;height:22px;border-radius:50%;border:1px solid var(--line);background:#fff;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:14px;color:var(--gold);transition:transform .3s,border-color .3s}
+.form-more[open] summary{border-color:rgba(180,133,75,.45);background:#fff}
+.form-more[open] summary i{transform:rotate(45deg);border-color:rgba(180,133,75,.45)}
+.form-more .more-body{padding-top:2px}
+
+/* ---------- 送出後 Thank You ---------- */
+.form-ok{margin-top:16px;background:#F2F9F4;border:1px solid #BFE4CB;border-radius:12px;padding:16px 18px;color:#1C6B37;font-size:13.5px;line-height:1.75}
+.form-ok.show{display:block}
+.ok-head{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.ok-ico{flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:#1FA855;color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;line-height:1}
+.form-ok h4{font-size:16px;color:#14562C;letter-spacing:.04em;margin:0}
+.form-ok p{margin:0;font-size:12.8px;line-height:1.8;color:#2C6B44}
+.ok-acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.ok-acts .btn{flex:1 1 190px;height:44px;font-size:13.5px;width:auto}
+.ok-acts .btn-line{background:#fff}
+.ok-small{font-size:11px;color:#5A8C6E;margin-top:10px}
+
+/* ---------- 收費與保固 ---------- */
+#terms{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.terms{display:grid;gap:12px;margin-top:8px}
+.term{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .3s,box-shadow .3s}
+.term[open]{border-color:rgba(180,133,75,.4);box-shadow:0 18px 40px -34px rgba(40,28,18,.55)}
+.term summary{list-style:none;cursor:pointer;padding:18px 22px;display:flex;align-items:center;gap:14px}
+.term summary::-webkit-details-marker{display:none}
+.term summary h4{margin:0;font-size:16px;letter-spacing:.05em}
+.term summary span{flex:1;font-size:11.5px;color:var(--muted);letter-spacing:.06em;text-align:right}
+.term summary i{flex:0 0 auto;width:24px;height:24px;border-radius:50%;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-style:normal;font-size:14px;color:var(--gold);transition:transform .3s,border-color .3s}
+.term[open] summary i{transform:rotate(45deg);border-color:rgba(180,133,75,.45)}
+.term-body{padding:0 22px 20px;color:var(--muted);font-size:14px;line-height:1.9;font-weight:300;border-top:1px dashed var(--line);padding-top:16px}
+.term-body ul{list-style:none;margin:0;padding:0}
+.term-body li{position:relative;padding-left:18px;margin-bottom:11px}
+.term-body li:last-child{margin-bottom:0}
+.term-body li::before{content:"";position:absolute;left:0;top:.72em;width:5px;height:5px;border-radius:50%;background:var(--gold);opacity:.85}
+.term-body strong{color:var(--ink);font-weight:600}
+.terms-note{font-size:12px;color:var(--muted);margin:16px 0 0;line-height:1.8;font-weight:300}
+
 /* ---------- 手機端專項優化（≤720px） ---------- */
 .book-cta{display:none}
 @media (max-width:720px){
@@ -574,6 +623,23 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
   .hero-stats b{font-size:23px}
   .trustband .item{font-size:11px;padding:12px 6px}
 }
+
+@media (max-width:720px){
+  .svc-cta{gap:10px;margin-top:14px}
+  .svc-wa{font-size:12px}
+  .form-more summary{padding:12px 13px;gap:8px}
+  .form-more summary b{font-size:12.5px}
+  .form-more summary span{font-size:11px}
+  .form-ok{padding:14px}
+  .form-ok h4{font-size:15px}
+  .ok-acts .btn{flex:1 1 100%;height:46px}
+  .term summary{padding:15px 16px;gap:10px}
+  .term summary h4{font-size:14.5px}
+  .term summary span{font-size:10.5px}
+  .term-body{padding:14px 16px 16px;font-size:13.5px;line-height:1.85}
+  .term-body li{margin-bottom:9px}
+  .terms-note{font-size:11.5px}
+}
 </style>
 </head>
 <body>
@@ -672,7 +738,7 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
         <div class="svc-body">
           <p>按你的生活習慣規劃動線與收納，細單位一樣可以有呼吸位。先出平面圖，再出 3D 效果圖，看得到才決定。</p>
           <ul class="svc-list"><li>平面佈局</li><li>3D 效果圖</li><li>材料配搭</li></ul>
-          <a href="#book" class="svc-link">預約設計諮詢 <span>→</span></a>
+          <div class="svc-cta"><a href="#bookform" class="svc-link">預約設計諮詢 <span>→</span></a><a href="#" class="svc-wa" data-wa="你好，我想查詢室內設計（平面圖＋3D 效果圖）服務，想了解免費上門度尺安排。">WhatsApp 直接問</a></div>
         </div>
       </article>
 
@@ -681,7 +747,7 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
         <div class="svc-body">
           <p>由拆舊、水電、泥水、木工到油漆，一個工期表跟到尾。舊樓翻新、居屋裝修、村屋改造均可處理。</p>
           <ul class="svc-list"><li>拆舊清運</li><li>水電喉管</li><li>泥水木工</li></ul>
-          <a href="#book" class="svc-link">預約全屋報價 <span>→</span></a>
+          <div class="svc-cta"><a href="#bookform" class="svc-link">預約全屋報價 <span>→</span></a><a href="#" class="svc-wa" data-wa="你好，我想查詢全屋裝修（拆舊・水電・泥水・木工・油漆）報價，想預約免費上門度尺。地區／屋苑：">WhatsApp 直接問</a></div>
         </div>
       </article>
 
@@ -690,7 +756,7 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
         <div class="svc-body">
           <p>香港單位寸金尺土，現成傢俬永遠差幾吋。東莞廠房度尺訂造，衣櫃、書櫃、電視櫃、廚櫃貼牆做到頂，廠家直銷價。</p>
           <ul class="svc-list"><li>衣櫃書櫃</li><li>廚櫃檯面</li><li>床架梳妝枱</li></ul>
-          <a href="#book" class="svc-link">查詢訂造價錢 <span>→</span></a>
+          <div class="svc-cta"><a href="#bookform" class="svc-link">查詢訂造價錢 <span>→</span></a><a href="#" class="svc-wa" data-wa="你好，我想查詢訂造傢俬（東莞廠房直銷），想了解度尺、出圖同報價安排。想做的傢俬：">WhatsApp 直接問</a></div>
         </div>
       </article>
 
@@ -1026,10 +1092,64 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
           <li>上樓搬運、現場組裝</li>
           <li>安裝後清理包裝廢料</li>
         </ul>
-        <a href="#" class="btn btn-ghost btn-sm" data-wa="你好，想查詢淘寶代購的收費同運費安排。">WhatsApp 查詢</a>
+        <a href="#" class="btn btn-ghost btn-sm" data-wa="你好，想查詢淘寶代購的收費同運費安排，包括集運、上樓搬運與安裝。想代購的貨品：">WhatsApp 查詢</a>
       </div>
     </div>
     <p class="pri-note">＊以上為參考資料，實際價格視單位面積、樓齡、用料及工程難度而定，一切以書面報價單及合約為準。</p>
+  </div>
+</section>
+
+<!-- ========== 收費與保固 ========== -->
+<section id="terms">
+  <div class="wrap">
+    <div class="sec-head center">
+      <div class="eyebrow">收費與保固</div>
+      <h2 class="sec-title">錢點計、點保養，一次講清</h2>
+      <p class="sec-sub">淘寶代購與搬運最容易出現「以為包咗」的爭議。以下把收費結構同保固邊界寫明，落單前就知道總數。</p>
+    </div>
+
+    <div class="terms">
+      <details class="term">
+        <summary><h4>淘寶代購・集運與包裝費</h4><span>4 個收費項目</span><i>+</i></summary>
+        <div class="term-body">
+          <ul>
+            <li><strong>代購與商品費</strong>：按淘寶商品實際成交金額計算；可協助核對規格尺寸、款式庫存及賣家信譽，減少買錯或漏件。</li>
+            <li><strong>跨境集運／物流費</strong>：按貨品實際重量或體積（材積重／立方米）計算，大型傢俬與石材檯面另議。</li>
+            <li><strong>加強包裝費</strong>：大型傢俬、石材、易碎品（燈具、鏡面、玻璃）會加木架或防震包裝，按實際需要分項列明。</li>
+            <li><strong>落單前報總數</strong>：以上各項於落單前逐項列明，沒有隱藏收費；貨到後如需補購零件，另行報價。</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="term">
+        <summary><h4>上樓搬運與安裝費</h4><span>按樓層與現場條件</span><i>+</i></summary>
+        <div class="term-body">
+          <ul>
+            <li><strong>有升降機直達單位</strong>：按件數、尺寸及重量計算基本搬運費。</li>
+            <li><strong>需行樓梯、升降機未能直達、推路較長</strong>：按實際樓層級數及步行距離另計附加費。</li>
+            <li><strong>偏遠地區、禁區、屋苑登記或押金</strong>：報價時提前說明，不會到場才加價。</li>
+            <li><strong>安裝服務</strong>：燈飾接駁、吊櫃／層架上牆、窗簾路軌、傢俬組裝，按項目提供明碼安裝報價。</li>
+            <li><strong>屋苑時段限制</strong>：香港不少屋苑對貨車停泊、載貨升降機及施工時段有規定，預約前請告知屋苑名稱及管理處要求，我們會盡量配合合規時段。</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="term">
+        <summary><h4>一年保固：涵蓋與不保事項</h4><span>按合約條款</span><i>+</i></summary>
+        <div class="term-body">
+          <ul>
+            <li><strong>涵蓋｜訂製傢俬結構與安裝</strong>：櫃體結構、層板承托、門鉸／路軌調校及安裝穩固度等，因手工或裝配問題引致的狀況。</li>
+            <li><strong>涵蓋｜裝修工程手工</strong>：保固期內因施工工藝問題引致的合理修補，具體工程項目以報價單／合約列明為準。</li>
+            <li><strong>不保｜人為損壞或使用不當</strong>：撞擊、刮花、超重承托、自行改裝或拆改傢俬／電路／水喉。</li>
+            <li><strong>不保｜環境與蟲害</strong>：長期浸水、滲水、冷凝水、通風不足導致發霉膨脹，或白蟻／蟲蛀等非施工本身造成的損耗。</li>
+            <li><strong>不保｜消耗件</strong>：燈泡、LED 燈帶、開關掣、密封膠條等日常損耗品。</li>
+            <li><strong>淘寶代購商品</strong>：產品質量及原廠保固由生產商／賣家負責；如屬我們安裝手工的問題，會按安裝保固條款跟進，代購商品的退換貨則按平台及品牌規則協助對接。</li>
+          </ul>
+        </div>
+      </details>
+    </div>
+
+    <p class="terms-note">以上為一般收費與保固說明，個別工程以書面報價單及合約條款為準。想核對你單位的情況，可 WhatsApp +852 6570 9697 或致電 6580 0856。</p>
   </div>
 </section>
 
@@ -1122,33 +1242,14 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
 
       <div class="form-card" id="bookform">
         <h3>預約免費上門度尺</h3>
-        <p class="hint">分七組填寫，約兩分鐘。填得越細，第一次報價就越接近真實；完成後按「傳送到 WhatsApp」，內容會自動整理成分段訊息。</p>
-        <form id="bookform" novalidate>
-          <div class="form-group first">
+        <p class="hint">先填 5 項核心資料，約 60 秒完成；預算與物料偏好可展開補充，填得越細報價越準。按「傳送到 WhatsApp」會自動整理成分段訊息。</p>
+        <form novalidate>          <div class="form-group first">
             <div class="group-title"><span>01</span>聯絡資料</div>
             <div class="f-row">
               <div class="field"><label for="f-name">稱呼 *</label><input id="f-name" name="name" type="text" placeholder="陳先生 / 陳太" autocomplete="name" required></div>
               <div class="field"><label for="f-tel">聯絡電話 *</label><input id="f-tel" name="tel" type="tel" placeholder="例：9123 4567" inputmode="tel" autocomplete="tel" required></div>
             </div>
-            <div class="f-row">
-              <div class="field"><label for="f-wa">WhatsApp（如與電話不同）</label><input id="f-wa" name="wa" type="tel" placeholder="選填" inputmode="tel"></div>
-              <div class="field"><label for="f-contact">偏好聯絡方式</label>
-                <select id="f-contact" name="contact">
-                  <option value="">未指定</option>
-                  <option>WhatsApp 文字</option><option>WhatsApp 語音／電話</option><option>直接來電</option>
-                </select>
-              </div>
-            </div>
-            <div class="f-row">
-              <div class="field"><label for="f-email">電郵（選填）</label><input id="f-email" name="email" type="email" placeholder="用於發送正式報價單" autocomplete="email"></div>
-              <div class="field"><label for="f-who">決策人</label>
-                <select id="f-who" name="who">
-                  <option value="">本人決定</option><option>需與家人商量</option><option>業主／租客代辦</option><option>公司／商舖管理層</option>
-                </select>
-              </div>
-            </div>
-          </div>
-
+                      </div>
           <div class="form-group">
             <div class="group-title"><span>02</span>單位資料</div>
             <div class="f-row">
@@ -1192,6 +1293,99 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
                   <option>商舖</option><option>餐廳</option><option>寫字樓／工作室</option><option>其他</option>
                 </select>
               </div>
+            </div>
+          </div>          <div class="form-group">
+            <div class="group-title"><span>03</span>工程項目（可多選，最少一項）*</div>
+            <div class="ticks">
+              <label class="tick"><input type="checkbox" name="scope" value="拆牆／改間隔"><span>拆牆／改間隔</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="全屋水電重做"><span>全屋水電重做</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="局部電位／燈位"><span>局部電位／燈位</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="來去水／水喉"><span>來去水／水喉</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="泥水鋪磚"><span>泥水鋪磚</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="木工／天花"><span>木工／天花</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="地板鋪設"><span>地板鋪設</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="油漆／批盪"><span>油漆／批盪</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="門窗更換"><span>門窗更換</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="訂造傢俬"><span>訂造傢俬</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="廚櫃訂造／檯面"><span>廚櫃訂造／檯面</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="冷氣／分體機"><span>冷氣／分體機</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="窗簾路軌／燈具"><span>窗簾路軌／燈具</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="淘寶代購"><span>淘寶代購</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="上樓安裝"><span>上樓安裝</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="局部維修／執漏"><span>局部維修／執漏</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="驗收後執漏"><span>驗收後執漏</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="未確定，想先諮詢"><span>未確定，想先諮詢</span></label>
+            </div>
+          </div>
+          <div class="form-group">
+            <div class="group-title"><span>04</span>預算與時間</div>
+            <div class="f-row">
+              <div class="field"><label for="f-budget">預算範圍</label>
+                <select id="f-budget" name="budget">
+                  <option value="">未確定</option>
+                  <option>3 萬以下</option><option>3–5 萬</option><option>5–8 萬</option>
+                  <option>8–12 萬</option><option>12–20 萬</option><option>20–30 萬</option>
+                  <option>30–50 萬</option><option>50–80 萬</option><option>80 萬以上</option>
+                </select>
+              </div>
+              <div class="field"><label for="f-start">期望開工</label>
+                <select id="f-start" name="start">
+                  <option value="">未確定</option>
+                  <option>兩星期內</option><option>一個月內</option><option>兩至三個月</option><option>半年內</option><option>未有計劃</option>
+                </select>
+              </div>
+            </div>
+            
+          </div>
+
+          <details class="form-more">
+            <summary><b>補充資料（可略）</b><span>填得越細，第一次報價越準</span><i>+</i></summary>
+            <div class="more-body">
+          <div class="form-group">
+            <div class="group-title"><span>05</span>其他聯絡資料（可略）</div>
+<div class="f-row">
+              <div class="field"><label for="f-wa">WhatsApp（如與電話不同）</label><input id="f-wa" name="wa" type="tel" placeholder="選填" inputmode="tel"></div>
+              <div class="field"><label for="f-contact">偏好聯絡方式</label>
+                <select id="f-contact" name="contact">
+                  <option value="">未指定</option>
+                  <option>WhatsApp 文字</option><option>WhatsApp 語音／電話</option><option>直接來電</option>
+                </select>
+              </div>
+            </div>
+            <div class="f-row">
+              <div class="field"><label for="f-email">電郵（選填）</label><input id="f-email" name="email" type="email" placeholder="用於發送正式報價單" autocomplete="email"></div>
+              <div class="field"><label for="f-who">決策人</label>
+                <select id="f-who" name="who">
+                  <option value="">本人決定</option><option>需與家人商量</option><option>業主／租客代辦</option><option>公司／商舖管理層</option>
+                </select>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="form-group">
+            <div class="group-title"><span>06</span>空間範圍（可多選）</div>
+            <div class="ticks">
+              <label class="tick"><input type="checkbox" name="space" value="全屋"><span>全屋</span></label>
+              <label class="tick"><input type="checkbox" name="space" value="客廳"><span>客廳</span></label>
+              <label class="tick"><input type="checkbox" name="space" value="飯廳"><span>飯廳</span></label>
+              <label class="tick"><input type="checkbox" name="space" value="廚房"><span>廚房</span></label>
+              <label class="tick"><input type="checkbox" name="space" value="主浴室"><span>主浴室</span></label>
+              <label class="tick"><input type="checkbox" name="space" value="客浴室"><span>客浴室</span></label>
+              <label class="tick"><input type="checkbox" name="space" value="主人房"><span>主人房</span></label>
+              <label class="tick"><input type="checkbox" name="space" value="睡房"><span>睡房</span></label>
+              <label class="tick"><input type="checkbox" name="space" value="書房／工作間"><span>書房／工作間</span></label>
+              <label class="tick"><input type="checkbox" name="space" value="玄關"><span>玄關</span></label>
+              <label class="tick"><input type="checkbox" name="space" value="露台／平台"><span>露台／平台</span></label>
+              <label class="tick"><input type="checkbox" name="space" value="雜物房／儲物"><span>雜物房／儲物</span></label>
+              <label class="tick"><input type="checkbox" name="space" value="走廊／樓梯"><span>走廊／樓梯</span></label>
+              <label class="tick"><input type="checkbox" name="space" value="全店／全層"><span>全店／全層</span></label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div class="group-title"><span>07</span>單位細節（可略）</div>
+<div class="f-row">
               <div class="field"><label for="f-age">樓齡</label>
                 <select id="f-age" name="age">
                   <option value="">未確定</option>
@@ -1257,54 +1451,10 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
                 <select id="f-bathqty" name="bath_qty"><option value="">1 個</option><option>2 個</option><option>3 個或以上</option></select>
               </div>
             </div>
-          </div>
 
-          <div class="form-group">
-            <div class="group-title"><span>03</span>空間範圍（可多選）</div>
-            <div class="ticks">
-              <label class="tick"><input type="checkbox" name="space" value="全屋"><span>全屋</span></label>
-              <label class="tick"><input type="checkbox" name="space" value="客廳"><span>客廳</span></label>
-              <label class="tick"><input type="checkbox" name="space" value="飯廳"><span>飯廳</span></label>
-              <label class="tick"><input type="checkbox" name="space" value="廚房"><span>廚房</span></label>
-              <label class="tick"><input type="checkbox" name="space" value="主浴室"><span>主浴室</span></label>
-              <label class="tick"><input type="checkbox" name="space" value="客浴室"><span>客浴室</span></label>
-              <label class="tick"><input type="checkbox" name="space" value="主人房"><span>主人房</span></label>
-              <label class="tick"><input type="checkbox" name="space" value="睡房"><span>睡房</span></label>
-              <label class="tick"><input type="checkbox" name="space" value="書房／工作間"><span>書房／工作間</span></label>
-              <label class="tick"><input type="checkbox" name="space" value="玄關"><span>玄關</span></label>
-              <label class="tick"><input type="checkbox" name="space" value="露台／平台"><span>露台／平台</span></label>
-              <label class="tick"><input type="checkbox" name="space" value="雜物房／儲物"><span>雜物房／儲物</span></label>
-              <label class="tick"><input type="checkbox" name="space" value="走廊／樓梯"><span>走廊／樓梯</span></label>
-              <label class="tick"><input type="checkbox" name="space" value="全店／全層"><span>全店／全層</span></label>
-            </div>
           </div>
-
           <div class="form-group">
-            <div class="group-title"><span>04</span>工程項目（可多選，最少一項）*</div>
-            <div class="ticks">
-              <label class="tick"><input type="checkbox" name="scope" value="拆牆／改間隔"><span>拆牆／改間隔</span></label>
-              <label class="tick"><input type="checkbox" name="scope" value="全屋水電重做"><span>全屋水電重做</span></label>
-              <label class="tick"><input type="checkbox" name="scope" value="局部電位／燈位"><span>局部電位／燈位</span></label>
-              <label class="tick"><input type="checkbox" name="scope" value="來去水／水喉"><span>來去水／水喉</span></label>
-              <label class="tick"><input type="checkbox" name="scope" value="泥水鋪磚"><span>泥水鋪磚</span></label>
-              <label class="tick"><input type="checkbox" name="scope" value="木工／天花"><span>木工／天花</span></label>
-              <label class="tick"><input type="checkbox" name="scope" value="地板鋪設"><span>地板鋪設</span></label>
-              <label class="tick"><input type="checkbox" name="scope" value="油漆／批盪"><span>油漆／批盪</span></label>
-              <label class="tick"><input type="checkbox" name="scope" value="門窗更換"><span>門窗更換</span></label>
-              <label class="tick"><input type="checkbox" name="scope" value="訂造傢俬"><span>訂造傢俬</span></label>
-              <label class="tick"><input type="checkbox" name="scope" value="廚櫃訂造／檯面"><span>廚櫃訂造／檯面</span></label>
-              <label class="tick"><input type="checkbox" name="scope" value="冷氣／分體機"><span>冷氣／分體機</span></label>
-              <label class="tick"><input type="checkbox" name="scope" value="窗簾路軌／燈具"><span>窗簾路軌／燈具</span></label>
-              <label class="tick"><input type="checkbox" name="scope" value="淘寶代購"><span>淘寶代購</span></label>
-              <label class="tick"><input type="checkbox" name="scope" value="上樓安裝"><span>上樓安裝</span></label>
-              <label class="tick"><input type="checkbox" name="scope" value="局部維修／執漏"><span>局部維修／執漏</span></label>
-              <label class="tick"><input type="checkbox" name="scope" value="驗收後執漏"><span>驗收後執漏</span></label>
-              <label class="tick"><input type="checkbox" name="scope" value="未確定，想先諮詢"><span>未確定，想先諮詢</span></label>
-            </div>
-          </div>
-
-          <div class="form-group">
-            <div class="group-title"><span>05</span>設計與物料偏好</div>
+            <div class="group-title"><span>08</span>設計與物料偏好</div>
             <label class="group-label">風格偏好（可多選）</label>
             <div class="ticks">
               <label class="tick"><input type="checkbox" name="style" value="現代簡約"><span>現代簡約</span></label>
@@ -1353,24 +1503,9 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
           </div>
 
           <div class="form-group">
-            <div class="group-title"><span>06</span>預算與時間</div>
-            <div class="f-row">
-              <div class="field"><label for="f-budget">預算範圍</label>
-                <select id="f-budget" name="budget">
-                  <option value="">未確定</option>
-                  <option>3 萬以下</option><option>3–5 萬</option><option>5–8 萬</option>
-                  <option>8–12 萬</option><option>12–20 萬</option><option>20–30 萬</option>
-                  <option>30–50 萬</option><option>50–80 萬</option><option>80 萬以上</option>
-                </select>
-              </div>
-              <div class="field"><label for="f-start">期望開工</label>
-                <select id="f-start" name="start">
-                  <option value="">未確定</option>
-                  <option>兩星期內</option><option>一個月內</option><option>兩至三個月</option><option>半年內</option><option>未有計劃</option>
-                </select>
-              </div>
-            </div>
-            <div class="f-row">
+            <div class="group-title"><span>09</span>時間與安排（可略）</div>
+<div class="f-row">
+<div class="f-row">
               <div class="field"><label for="f-measure">希望度尺日期</label><input id="f-measure" name="measure_date" type="date"></div>
               <div class="field"><label for="f-finish">希望完工日期</label><input id="f-finish" name="finish_date" type="date"></div>
             </div>
@@ -1414,10 +1549,10 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
                 </select>
               </div>
             </div>
-          </div>
 
+          </div>
           <div class="form-group">
-            <div class="group-title"><span>07</span>補充說明</div>
+            <div class="group-title"><span>10</span>補充說明</div>
             <div class="field"><label for="f-note">其他要求或特別情況</label><textarea id="f-note" name="note" placeholder="例如：樓上有滲水、想保留部分舊櫃、需要配合租客時間、想睇代購梳化……"></textarea></div>
             <div class="f-row">
               <div class="field"><label for="f-ref">從哪裡知道我們</label>
@@ -1434,12 +1569,21 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
               </div>
             </div>
           </div>
-
+            </div>
+          </details>
           <button type="submit" class="btn btn-gold">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
             傳送到 WhatsApp
           </button>
-          <div class="form-ok" id="ok">已為你準備好 WhatsApp 訊息（已按聯絡／單位／空間／工程／物料／預算分組列出），請在對話視窗按「發送」。如未自動開啟，可直接致電 +852 6580 0856。</div>
+          <div class="form-ok" id="ok">
+            <div class="ok-head"><span class="ok-ico">✓</span><h4>已收到你的預約資料</h4></div>
+            <p>訊息已按聯絡／單位／工程／預算分組排好，並已在 WhatsApp 視窗開啟，請按「發送」。顧問收到後會確認上門時間，一般 24 小時內回覆。</p>
+            <div class="ok-acts">
+              <a class="btn btn-gold btn-sm" id="okwa" href="#" target="_blank" rel="noopener">立即開啟 WhatsApp 加速對接</a>
+              <a class="btn btn-line btn-sm" href="tel:+85265800856">致電 6580 0856</a>
+            </div>
+            <p class="ok-small">如 WhatsApp 沒自動彈出，可按上面按鈕重開。</p>
+          </div>
           <p class="form-note">你的資料只用作聯絡及報價，不會轉交第三方或用於推銷。</p>
         </form>
       </div>
@@ -1636,7 +1780,8 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
   counters.forEach(function(c){co.observe(c)});
 
   // 預約表單 → WhatsApp（分段訊息）
-  var form=document.getElementById('bookform');
+  var formCard=document.getElementById('bookform');
+  var form=formCard?formCard.querySelector('form'):document.querySelector('form');
   form.addEventListener('submit',function(e){
     e.preventDefault();
     var d=new FormData(form),g=function(k){return (d.get(k)||'').toString().trim()};
@@ -1699,7 +1844,9 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
     if(g('urgent'))L.push('回覆要求：'+g('urgent'));
     if(g('note'))L.push('','備註：'+g('note'));
     var msg=L.join('\n');
-    document.getElementById('ok').classList.add('show');
+    var ok=document.getElementById('ok'),okwa=document.getElementById('okwa');
+    if(okwa){okwa.href=WA+'?text='+encodeURIComponent(msg);}
+    if(ok){ok.classList.add('show');try{ok.scrollIntoView({block:'center',behavior:'smooth'})}catch(err){ok.scrollIntoView()}}
     window.open(WA+'?text='+encodeURIComponent(msg),'_blank');
   });
 })();
