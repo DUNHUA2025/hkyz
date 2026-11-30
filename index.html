@@ -13,7 +13,7 @@
 <meta property="og:image" content="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VIwbbbLr2olHSDxOYkocnsRvnUd">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231C1815'/%3E%3Cpath d='M14 30 32 16l18 14' fill='none' stroke='%23C09455' stroke-width='4'/%3E%3Cpath d='M20 28v20h24V28' fill='none' stroke='%23C09455' stroke-width='3.4'/%3E%3Cpath d='M27 40h10' stroke='%23C09455' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://miaoda.feishu.cn">
-<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+TC:wght@400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;700&display=swap">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap">
 <style>
 :root{
   --ink:#1C1815;
@@ -28,8 +28,8 @@
   --wood:#6F4E33;
   --wa:#1FA855;
   --shadow:0 18px 50px -22px rgba(40,28,18,.35);
-  --serif:"Noto Serif TC","Songti TC","PingFang TC","Microsoft JhengHei",serif;
-  --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",-apple-system,sans-serif;
+  --serif:"Microsoft YaHei","微软雅黑","Microsoft JhengHei","PingFang TC","Noto Sans TC",sans-serif;
+  --sans:"Microsoft YaHei","微软雅黑","Microsoft JhengHei","PingFang TC","Noto Sans TC",-apple-system,sans-serif;
   --max:1220px;
   --pad:clamp(20px,5vw,48px);
 }
@@ -163,6 +163,24 @@ section{padding:clamp(66px,8vw,120px) 0}
 .svc-list li{font-size:11.5px;color:var(--ink-2);background:var(--cream);border:1px solid var(--line);border-radius:100px;padding:3px 10px;letter-spacing:.02em}
 .svc-link{display:inline-flex;align-items:center;gap:6px;margin-top:16px;font-size:13px;color:var(--gold);font-weight:500;transition:gap .25s}
 .svc:hover .svc-link{gap:11px}
+
+/* ---------- 廠家直銷 ---------- */
+#factory{background:var(--sand);position:relative;overflow:hidden}
+#factory::before{content:"";position:absolute;left:50%;top:-140px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(168,124,78,.10),transparent 70%);pointer-events:none}
+.fac-grid{display:grid;grid-template-columns:1fr 1.02fr;gap:clamp(28px,4.6vw,64px);align-items:start;position:relative}
+.fac-left{position:sticky;top:96px}
+.fac-left .eyebrow{color:var(--gold);letter-spacing:.2em;margin-bottom:16px}
+.fac-left h2{font-size:clamp(26px,3.2vw,38px);line-height:1.42;letter-spacing:.03em;margin:0 0 18px}
+.fac-left h2 em{font-style:normal;color:var(--wood)}
+.fac-left p{font-size:14.2px;line-height:1.95;color:var(--muted);font-weight:300;margin:0 0 8px}
+.fac-stat{display:flex;gap:clamp(16px,2.6vw,38px);margin:26px 0 30px;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.fac-stat b{display:block;font-family:var(--serif);font-size:clamp(20px,2.3vw,28px);color:var(--wood);line-height:1.2}
+.fac-stat span{display:block;margin-top:4px;font-size:11px;letter-spacing:.1em;color:var(--muted)}
+.fac-item{display:flex;gap:16px;padding:22px 0;border-bottom:1px dashed rgba(60,45,32,.14)}
+.fac-item:first-child{padding-top:4px}
+.fac-item .n{font-family:var(--serif);font-size:12.5px;letter-spacing:.14em;color:var(--gold);min-width:26px;padding-top:3px}
+.fac-item h4{margin:0 0 6px;font-size:16px;letter-spacing:.05em;font-weight:600}
+.fac-item p{margin:0;font-size:13.4px;line-height:1.9;color:var(--muted);font-weight:300}
 
 /* ---------- taobao ---------- */
 #taobao{background:var(--ink);color:#F5EDE2;position:relative;overflow:hidden}
@@ -299,6 +317,22 @@ section{padding:clamp(66px,8vw,120px) 0}
 .form-ok{display:none;margin-top:14px;background:#EFF8F1;border:1px solid #BFE4CB;color:#1C6B37;border-radius:10px;padding:12px 14px;font-size:13px;line-height:1.7}
 .form-ok.show{display:block}
 
+
+/* 分段表單 */
+.form-group{padding-top:18px;margin-top:6px;border-top:1px dashed var(--line)}
+.form-group.first{border-top:0;padding-top:0}
+.group-title{display:flex;align-items:center;gap:9px;font-size:11.5px;letter-spacing:.16em;color:var(--gold);margin:0 0 14px;font-weight:500}
+.group-title span{font-family:var(--serif);font-size:11px;color:var(--wood);background:var(--cream);border:1px solid var(--line);border-radius:6px;padding:2px 7px;letter-spacing:.1em}
+.area-grid{display:grid;grid-template-columns:1fr 112px;gap:10px}
+.group-label{display:block;font-size:11.5px;letter-spacing:.1em;color:var(--muted);margin:0 0 9px}
+.ticks{display:flex;flex-wrap:wrap;gap:7px}
+.tick{position:relative;cursor:pointer}
+.tick input{position:absolute;opacity:0;width:0;height:0}
+.tick span{display:inline-block;font-size:12.3px;line-height:1;padding:9px 13px;border:1px solid var(--line);border-radius:100px;background:#fff;color:var(--ink-2);transition:all .2s;white-space:nowrap}
+.tick:hover span{border-color:var(--gold);color:var(--gold)}
+.tick input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}
+.tick input:focus-visible+span{box-shadow:0 0 0 3px rgba(180,133,75,.18)}
+
 /* ---------- footer ---------- */
 footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px,6vw,80px) 0 0;font-size:13.5px}
 .f-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:clamp(24px,4vw,50px);padding-bottom:44px}
@@ -331,6 +365,19 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
 .rv-up{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.3,1),transform .8s cubic-bezier(.2,.7,.3,1)}
 .rv-up.in{opacity:1;transform:none}
 
+/* ---------- map ---------- */
+.map-card{display:grid;grid-template-columns:1fr;margin-top:2px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.map-wrap{position:relative;min-height:250px;background:var(--sand)}
+.map-fallback{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:var(--muted);font-size:13px;letter-spacing:.04em;text-align:center;padding:0 24px;z-index:0}
+.map-fallback span{font-size:11.5px;opacity:.8}
+.map-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:saturate(.92);z-index:1}
+.map-chip{position:absolute;left:16px;top:16px;z-index:2;background:rgba(28,24,21,.9);color:#fff;font-size:12.5px;letter-spacing:.04em;padding:9px 15px;border-radius:100px;display:flex;align-items:center;gap:8px;backdrop-filter:blur(6px);box-shadow:0 10px 24px -12px rgba(0,0,0,.8)}
+.map-chip svg{width:15px;height:15px;color:var(--gold-2);flex:0 0 auto}
+.map-chip b{color:var(--gold-2);font-weight:500}
+.map-side{padding:14px 16px 16px;display:flex;flex-direction:column}
+.map-side p{margin:0 0 18px;font-size:13.2px;color:var(--muted);font-weight:300;line-height:1.85}
+.map-side .btn{align-self:flex-start}
+
 /* ---------- responsive ---------- */
 @media (max-width:1080px){
   .menu{display:none}
@@ -343,8 +390,12 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
   .tb-media{order:-1}
   .pri-grid{grid-template-columns:1fr}
   .book-grid{grid-template-columns:1fr}
+  .map-card{grid-template-columns:1fr}
+  .map-wrap{min-height:240px}
   .f-grid{grid-template-columns:1fr 1fr}
   .p-line{display:none}
+  .fac-grid{grid-template-columns:1fr;gap:24px}
+  .fac-left{position:static}
 }
 @media (max-width:720px){
   body{font-size:15.5px}
@@ -361,6 +412,8 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
   .trustband .item{flex:0 0 50%;border-bottom:1px solid rgba(255,255,255,.08);font-size:12px}
   .sec-head{flex-direction:column;align-items:flex-start;gap:14px}
   .svc-grid,.g-grid,.rv-grid,.p-steps,.f-row{grid-template-columns:1fr}
+  .fac-stat{gap:14px 22px;flex-wrap:wrap;margin:20px 0 24px}
+  .fac-item{padding:18px 0}
   .gal{grid-template-columns:1fr 1fr;gap:10px}
   .gal figcaption{padding:54px 14px 13px}
   .f-grid{grid-template-columns:1fr}
@@ -398,7 +451,7 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
   <div class="wrap">
     <div class="topbar-left"><span class="dot"></span>全港18區免費上門度尺｜書面報價・一年工程保固</div>
     <div class="topbar-right">
-      <a href="tel:+85265709697"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5c0-1 1-2 2-2h2l2 5-2 2a12 12 0 0 0 6 6l2-2 5 2v2c0 1-1 2-2 2a16 16 0 0 1-16-16Z"/></svg>+852 6570 9697</a>
+      <a href="tel:+85265800856"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5c0-1 1-2 2-2h2l2 5-2 2a12 12 0 0 0 6 6l2-2 5 2v2c0 1-1 2-2 2a16 16 0 0 1-16-16Z"/></svg>+852 6580 0856</a>
       <a href="#" data-wa="">WhatsApp 即時查詢</a>
     </div>
   </div>
@@ -418,6 +471,7 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
     </a>
     <nav class="menu" aria-label="主選單">
       <a href="#services">服務項目</a>
+      <a href="#factory">廠家直銷</a>
       <a href="#taobao">淘寶代購</a>
       <a href="#works">案例作品</a>
       <a href="#process">服務流程</a>
@@ -425,7 +479,7 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
       <a href="#faq">常見問題</a>
     </nav>
     <div class="nav-cta">
-      <div class="nav-tel"><small>服務熱線</small><b>6570 9697</b></div>
+      <div class="nav-tel"><small>服務熱線</small><b>6580 0856</b></div>
       <a href="#book" class="btn btn-gold btn-sm">預約免費度尺</a>
       <button class="burger" id="burger" aria-label="開啟選單" aria-expanded="false"><span></span></button>
     </div>
@@ -437,9 +491,9 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
   <div class="hero-bg" role="img" aria-label="香港海景住宅客廳實景"></div>
   <div class="wrap">
     <div class="hero-inner">
-      <div class="eyebrow">香港 · 全屋定製 × 淘寶代購 × 上樓安裝</div>
+      <div class="eyebrow">香港 · 全屋定製 廠家直銷 × 淘寶代購上樓安裝</div>
       <h1>把香港的每一呎，<br>都變成<em>值得住</em>的地方</h1>
-      <p class="hero-sub">由設計、採購到上樓安裝，我們替香港家庭處理裝修裡最麻煩的部分——免費上門度尺、白紙黑字報價、一年工程保固，全港十八區一站到位。</p>
+      <p class="hero-sub">東莞廠房生產櫃體與傢俬，省去中間代理差價；由設計、生產到上樓安裝一條龍——免費上門度尺、白紙黑字報價、一年工程保固，全港十八區一站到位。</p>
       <div class="hero-btns">
         <a href="#" class="btn btn-wa" data-wa="你好，我想查詢裝修／淘寶代購服務，麻煩安排免費上門度尺。">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
@@ -461,7 +515,7 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
 <!-- ========== 信任帶 ========== -->
 <div class="trustband">
   <div class="inner wrap" style="max-width:none">
-    <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m12 3 7 3v6c0 4-3 7-7 9-7-2-7-5-7-9V6Z"/><path d="m9 12 2 2 4-4"/></svg><b>持牌經營</b>正規裝修公司</div>
+    <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 20V11l6-4v4l6-4v4l6-2v11Z"/><path d="M8 20v-3h3v3"/></svg><b>廠家直銷</b>東莞廠房生產</div>
     <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><b>1年</b>工程保固</div>
     <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 3h9l4 4v14H6Z"/><path d="M9 10h7M9 14h7"/></svg><b>書面</b>合約報價</div>
     <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m3 8 4 12h10l4-12Z"/><path d="M9 12h6"/></svg><b>完工驗收</b>後付款</div>
@@ -500,9 +554,9 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
       </article>
 
       <article class="svc rv-up">
-        <div class="svc-media"><span class="svc-desc">尺寸量身</span><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TaAbbck8WopJfox2N02cGn7snXb" alt="訂製傢俬 客廳櫃體" loading="lazy"><span class="svc-tag">傢俬訂製</span></div>
+        <div class="svc-media"><span class="svc-desc">東莞廠房</span><img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TaAbbck8WopJfox2N02cGn7snXb" alt="訂製傢俬 客廳櫃體" loading="lazy"><span class="svc-tag">傢俬訂製</span></div>
         <div class="svc-body">
-          <p>香港單位寸金尺土，現成傢俬永遠差幾吋。度尺後訂造，衣櫃、書櫃、電視櫃、廚櫃貼牆做到頂。</p>
+          <p>香港單位寸金尺土，現成傢俬永遠差幾吋。東莞廠房度尺訂造，衣櫃、書櫃、電視櫃、廚櫃貼牆做到頂，廠家直銷價。</p>
           <ul class="svc-list"><li>衣櫃書櫃</li><li>廚櫃檯面</li><li>床架梳妝枱</li></ul>
           <a href="#book" class="svc-link">查詢訂造價錢 <span>→</span></a>
         </div>
@@ -538,6 +592,57 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
   </div>
 </section>
 
+<!-- ========== 廠家直銷 ========== -->
+<section id="factory">
+  <div class="wrap">
+    <div class="fac-grid">
+      <div class="fac-left">
+        <div class="eyebrow">全屋定製 · 廠家直銷</div>
+        <h2>東莞廠房生產，<br>價錢由<em>源頭</em>做起</h2>
+        <p>櫃體、門板、檯面到床架，我們的訂造傢俬由東莞廠房直接生產。板材、五金、封邊、尺寸全部自己控制，不經代理、不靠外發加工。</p>
+        <p>同一份用料規格，少一層中間加價，報價自然更貼近成本。這也是我們敢在全港十八區免費上門度尺的原因。</p>
+        <div class="fac-stat">
+          <div><b>東莞</b><span>廠房生產</span></div>
+          <div><b>0</b><span>中間代理</span></div>
+          <div><b>1</b><span>團隊跟到尾</span></div>
+        </div>
+        <a href="#book" class="btn btn-gold">預約免費上門度尺 · 取廠家報價</a>
+      </div>
+
+      <div class="fac-right">
+        <div class="fac-item">
+          <div class="n">01</div>
+          <div>
+            <h4>廠家直銷，省去代理差價</h4>
+            <p>跳過批發、陳列、門店層層加價，報價直接對廠。同樣的板材與五金規格，價錢不必為中間環節埋單。</p>
+          </div>
+        </div>
+        <div class="fac-item">
+          <div class="n">02</div>
+          <div>
+            <h4>尺寸不設限，貼牆做到頂</h4>
+            <p>香港單位再窄，都可以按實際牆身、樓底、樑位、窗位訂造，騎樓底、凹位、斜角位一樣用盡，不留多餘虛位。</p>
+          </div>
+        </div>
+        <div class="fac-item">
+          <div class="n">03</div>
+          <div>
+            <h4>板材五金自己揀，逐項列明</h4>
+            <p>生態板、多層實木、夾板，門鉸與路軌品牌、顏色、封邊款式，落單前寫清楚，驗收時對版對色，不用猜。</p>
+          </div>
+        </div>
+        <div class="fac-item">
+          <div class="n">04</div>
+          <div>
+            <h4>生產、運輸、上樓安裝一條龍</h4>
+            <p>廠房出貨、預約上樓、現場安裝由同一團隊跟進。尺寸有出入、配件有問題，即場處理，不必在幾方之間傳話。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ========== 淘寶代購 ========== -->
 <section id="taobao">
   <div class="wrap">
@@ -560,7 +665,7 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
             WhatsApp 查詢代購
           </a>
-          <a href="tel:+85265709697" class="btn btn-ghost">致電 6570 9697</a>
+          <a href="tel:+85265800856" class="btn btn-ghost">致電 6580 0856</a>
         </div>
         <div class="tb-notes">
           <span>價格透明・事先報價</span>
@@ -822,7 +927,7 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
       </div>
       <div class="faq-item">
         <button class="faq-q" aria-expanded="false">如何預約免費上門度尺？<span class="pm"></span></button>
-        <div class="faq-a"><p>可透過本頁預約表格、WhatsApp 或致電 +852 6570 9697。我們一般於 24 小時內回覆並確認上門時間，完全免費、不需任何承諾。</p></div>
+        <div class="faq-a"><p>可透過本頁預約表格、WhatsApp 或致電 +852 6580 0856。我們一般於 24 小時內回覆並確認上門時間，完全免費、不需任何承諾。</p></div>
       </div>
       <div class="faq-item">
         <button class="faq-q" aria-expanded="false">完工後有什麼保固？<span class="pm"></span></button>
@@ -853,13 +958,27 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
             <span class="info-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></span>
             <div><small>WhatsApp（最快）</small><strong>+852 6570 9697</strong><span>文字或語音都可以，直接傳單位相片更快</span></div>
           </a>
-          <a class="info" href="tel:+85265709697">
+          <a class="info" href="tel:+85265800856">
             <span class="info-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5c0-1 1-2 2-2h2l2 5-2 2a12 12 0 0 0 6 6l2-2 5 2v2c0 1-1 2-2 2a16 16 0 0 1-16-16Z"/></svg></span>
-            <div><small>服務熱線</small><strong>+852 6570 9697</strong><span>週一至週六 09:00–19:00｜週日 10:00–17:00</span></div>
+            <div><small>服務熱線</small><strong>+852 6580 0856</strong><span>週一至週六 09:00–19:00｜週日 10:00–17:00</span></div>
           </a>
           <div class="info">
             <span class="info-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
-            <div><small>門市地址</small><strong>新界屯門石排頭路5號<br>偉昌工業中心地下 I 鋪</strong><span>可預約到店看材料樣板</span></div>
+            <div><small>門市地址</small><strong>新界屯門石排頭路5號<br>偉昌工業中心地下 I 鋪</strong><span>石排輕鐵站對面，步行約 1 分鐘；可預約到店看材料樣板</span></div>
+          </div>
+          <div class="map-card rv-up">
+            <div class="map-wrap">
+                    <div class="map-fallback">地圖載入中⋯⋯<br><span>如未能顯示，請用下方按鈕開啟 Google 地圖</span></div>
+                    <iframe title="雅緻全屋定製門市位置：屯門石排頭路5號偉昌工業中心" src="https://maps.google.com/maps?q=%E5%81%89%E6%98%8C%E5%B7%A5%E6%A5%AD%E4%B8%AD%E5%BF%83%20%E5%B1%AF%E9%96%80%E7%9F%B3%E6%8E%92%E9%A0%AD%E8%B7%AF5%E8%99%9F&hl=zh-HK&z=17&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                    <div class="map-chip">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 15h4l2-4h4l2 4h4"/><circle cx="7" cy="17" r="1.6"/><circle cx="17" cy="17" r="1.6"/><path d="M6 15V9m12 6v6"/></svg>
+                      <span><b>石排輕鐵站</b>對面 · 步行約 1 分鐘</span>
+                    </div>
+                  </div>
+            <div class="map-side">
+                    <p>輕鐵「石排站」落車，過馬路即到；自駕可停偉昌工業中心車位。到店可看板材、門板色板及五金樣本，亦可即場預約上門度尺。</p>
+                    <a class="btn btn-line btn-sm" href="https://www.google.com/maps/search/?api=1&query=%E5%81%89%E6%98%8C%E5%B7%A5%E6%A5%AD%E4%B8%AD%E5%BF%83%20%E5%B1%AF%E9%96%80%E7%9F%B3%E6%8E%92%E9%A0%AD%E8%B7%AF5%E8%99%9F" target="_blank" rel="noopener">在 Google 地圖開啟導航</a>
+            </div>
           </div>
           <a class="info" href="mailto:hkelegant852@gmail.com">
             <span class="info-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
@@ -870,48 +989,329 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
 
       <div class="form-card">
         <h3>預約免費上門度尺</h3>
-        <p class="hint">填寫後按「傳送到 WhatsApp」，內容會自動填入對話，再按發送即可。</p>
+        <p class="hint">分七組填寫，約兩分鐘。填得越細，第一次報價就越接近真實；完成後按「傳送到 WhatsApp」，內容會自動整理成分段訊息。</p>
         <form id="bookform" novalidate>
-          <div class="f-row">
-            <div class="field"><label for="f-name">稱呼</label><input id="f-name" name="name" type="text" placeholder="陳先生 / 陳太" autocomplete="name" required></div>
-            <div class="field"><label for="f-tel">聯絡電話</label><input id="f-tel" name="tel" type="tel" placeholder="例：9123 4567" inputmode="tel" autocomplete="tel" required></div>
-          </div>
-          <div class="f-row">
-            <div class="field"><label for="f-area">單位地區</label>
-              <select id="f-area" name="area" required>
-                <option value="">請選擇</option>
-                <option>中西區 / 灣仔</option><option>東區 / 南區</option>
-                <option>油尖旺 / 深水埗</option><option>九龍城 / 黃大仙</option><option>觀塘 / 葵青</option>
-                <option>荃灣 / 屯門</option><option>元朗 / 北區</option><option>大埔 / 沙田</option><option>西貢 / 離島</option>
-              </select>
+          <div class="form-group first">
+            <div class="group-title"><span>01</span>聯絡資料</div>
+            <div class="f-row">
+              <div class="field"><label for="f-name">稱呼 *</label><input id="f-name" name="name" type="text" placeholder="陳先生 / 陳太" autocomplete="name" required></div>
+              <div class="field"><label for="f-tel">聯絡電話 *</label><input id="f-tel" name="tel" type="tel" placeholder="例：9123 4567" inputmode="tel" autocomplete="tel" required></div>
             </div>
-            <div class="field"><label for="f-type">服務類型</label>
-              <select id="f-type" name="type" required>
-                <option value="">請選擇</option>
-                <option>全屋裝修</option><option>室內設計 / 平面圖</option><option>廚房翻新</option><option>浴室翻新</option>
-                <option>傢俬訂製</option><option>油漆 / 牆身維修</option><option>商業空間裝修</option><option>淘寶代購 + 上樓安裝</option>
-              </select>
+            <div class="f-row">
+              <div class="field"><label for="f-wa">WhatsApp（如與電話不同）</label><input id="f-wa" name="wa" type="tel" placeholder="選填" inputmode="tel"></div>
+              <div class="field"><label for="f-contact">偏好聯絡方式</label>
+                <select id="f-contact" name="contact">
+                  <option value="">未指定</option>
+                  <option>WhatsApp 文字</option><option>WhatsApp 語音／電話</option><option>直接來電</option>
+                </select>
+              </div>
             </div>
-          </div>
-          <div class="f-row">
-            <div class="field"><label for="f-size">單位面積（約）</label><input id="f-size" name="size" type="text" placeholder="例：450 呎 / 未確定"></div>
-            <div class="field"><label for="f-budget">預算範圍</label>
-              <select id="f-budget" name="budget">
-                <option value="">未確定</option>
-                <option>5 萬以下</option><option>5–10 萬</option><option>10–20 萬</option><option>20–40 萬</option><option>40 萬以上</option>
-              </select>
+            <div class="f-row">
+              <div class="field"><label for="f-email">電郵（選填）</label><input id="f-email" name="email" type="email" placeholder="用於發送正式報價單" autocomplete="email"></div>
+              <div class="field"><label for="f-who">決策人</label>
+                <select id="f-who" name="who">
+                  <option value="">本人決定</option><option>需與家人商量</option><option>業主／租客代辦</option><option>公司／商舖管理層</option>
+                </select>
+              </div>
             </div>
           </div>
-          <div class="field"><label for="f-note">補充說明</label><textarea id="f-note" name="note" placeholder="例如：想今年 12 月前完工、想睇代購梳化、舊樓要重做水電……"></textarea></div>
+
+          <div class="form-group">
+            <div class="group-title"><span>02</span>單位資料</div>
+            <div class="f-row">
+              <div class="field"><label for="f-area">所屬地區 *</label>
+                <select id="f-area" name="area" required>
+                  <option value="">請選擇（逐區列出）</option>
+                  <optgroup label="香港島">
+                    <option>中西區（中環・上環・西環・半山）</option>
+                    <option>灣仔區（灣仔・銅鑼灣・跑馬地）</option>
+                    <option>東區（北角・鰂魚涌・西灣河・柴灣）</option>
+                    <option>南區（香港仔・鴨脷洲・赤柱・薄扶林）</option>
+                  </optgroup>
+                  <optgroup label="九龍">
+                    <option>油尖旺（尖沙咀・旺角・油麻地・大角咀）</option>
+                    <option>深水埗（深水埗・長沙灣・荔枝角・石硤尾）</option>
+                    <option>九龍城（九龍城・土瓜灣・紅磡・啟德）</option>
+                    <option>黃大仙（黃大仙・鑽石山・慈雲山・新蒲崗）</option>
+                    <option>觀塘（觀塘・九龍灣・藍田・油塘）</option>
+                  </optgroup>
+                  <optgroup label="新界">
+                    <option>葵青（葵涌・青衣）</option>
+                    <option>荃灣（荃灣・深井・馬灣）</option>
+                    <option>屯門（屯門・兆康・掃管笏）</option>
+                    <option>元朗（元朗・天水圍・錦田）</option>
+                    <option>北區（上水・粉嶺・沙頭角）</option>
+                    <option>大埔（大埔・太和・白石角）</option>
+                    <option>沙田（沙田・馬鞍山・火炭）</option>
+                    <option>西貢（西貢・將軍澳・坑口）</option>
+                    <option>離島（東涌・大嶼山・長洲・南丫島）</option>
+                  </optgroup>
+                </select>
+              </div>
+              <div class="field"><label for="f-estate">屋苑／大廈及座數</label><input id="f-estate" name="estate" type="text" placeholder="例：屯門 大興花園 3 座"></div>
+            </div>
+            <div class="f-row">
+              <div class="field"><label for="f-unit">單位類型 *</label>
+                <select id="f-unit" name="unit" required>
+                  <option value="">請選擇</option>
+                  <option>公屋</option><option>居屋</option><option>私人屋苑</option><option>單幢樓</option>
+                  <option>唐樓</option><option>村屋</option><option>獨立屋</option><option>服務式住宅</option>
+                  <option>商舖</option><option>餐廳</option><option>寫字樓／工作室</option><option>其他</option>
+                </select>
+              </div>
+              <div class="field"><label for="f-age">樓齡</label>
+                <select id="f-age" name="age">
+                  <option value="">未確定</option>
+                  <option>3 年以下 / 新樓</option><option>3–10 年</option><option>10–20 年</option><option>20–30 年</option><option>30 年以上</option>
+                </select>
+              </div>
+            </div>
+            <div class="field"><label for="f-size">實用面積</label>
+              <div class="area-grid">
+                <input id="f-size" name="size" type="number" min="20" max="6000" step="1" placeholder="例：450" inputmode="numeric">
+                <select id="f-size-unit" name="size_unit" aria-label="面積單位">
+                  <option>呎</option><option>平方米</option>
+                </select>
+              </div>
+            </div>
+            <div class="f-row">
+              <div class="field"><label for="f-room">間隔</label>
+                <select id="f-room" name="room">
+                  <option value="">未確定</option>
+                  <option>開放式</option><option>1 房</option><option>2 房</option><option>3 房</option><option>4 房或以上</option><option>複式／相連單位</option>
+                </select>
+              </div>
+              <div class="field"><label for="f-floor">樓層</label>
+                <select id="f-floor" name="floor">
+                  <option value="">未確定</option>
+                  <option>地下／低層</option><option>中層</option><option>高層</option><option>頂層／連天台</option>
+                </select>
+              </div>
+            </div>
+            <div class="f-row">
+              <div class="field"><label for="f-view">座向／景觀</label>
+                <select id="f-view" name="view">
+                  <option value="">未確定</option>
+                  <option>海景</option><option>山景</option><option>樓景</option><option>內園景</option><option>街景</option>
+                </select>
+              </div>
+              <div class="field"><label for="f-balcony">露台／平台</label>
+                <select id="f-balcony" name="balcony">
+                  <option value="">沒有</option>
+                  <option>有露台</option><option>有平台</option><option>露台連平台</option><option>連天台</option>
+                </select>
+              </div>
+            </div>
+            <div class="f-row">
+              <div class="field"><label for="f-status">現況</label>
+                <select id="f-status" name="status">
+                  <option value="">未確定</option>
+                  <option>空置交吉</option><option>自住中</option><option>有租客</option><option>新樓未入伙</option><option>即將收樓</option>
+                </select>
+              </div>
+              <div class="field"><label for="f-plan">現有圖紙</label>
+                <select id="f-plan" name="plan">
+                  <option value="">未確定</option>
+                  <option>已有平面圖</option><option>已有 3D 圖</option><option>只有手繪草圖</option><option>沒有，需要你們出圖</option>
+                </select>
+              </div>
+            </div>
+            <div class="f-row">
+              <div class="field"><label for="f-kitqty">廚房數量</label>
+                <select id="f-kitqty" name="kit_qty"><option value="">1 個</option><option>2 個</option><option>沒有廚房</option></select>
+              </div>
+              <div class="field"><label for="f-bathqty">浴室數量</label>
+                <select id="f-bathqty" name="bath_qty"><option value="">1 個</option><option>2 個</option><option>3 個或以上</option></select>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div class="group-title"><span>03</span>空間範圍（可多選）</div>
+            <div class="ticks">
+              <label class="tick"><input type="checkbox" name="space" value="全屋"><span>全屋</span></label>
+              <label class="tick"><input type="checkbox" name="space" value="客廳"><span>客廳</span></label>
+              <label class="tick"><input type="checkbox" name="space" value="飯廳"><span>飯廳</span></label>
+              <label class="tick"><input type="checkbox" name="space" value="廚房"><span>廚房</span></label>
+              <label class="tick"><input type="checkbox" name="space" value="主浴室"><span>主浴室</span></label>
+              <label class="tick"><input type="checkbox" name="space" value="客浴室"><span>客浴室</span></label>
+              <label class="tick"><input type="checkbox" name="space" value="主人房"><span>主人房</span></label>
+              <label class="tick"><input type="checkbox" name="space" value="睡房"><span>睡房</span></label>
+              <label class="tick"><input type="checkbox" name="space" value="書房／工作間"><span>書房／工作間</span></label>
+              <label class="tick"><input type="checkbox" name="space" value="玄關"><span>玄關</span></label>
+              <label class="tick"><input type="checkbox" name="space" value="露台／平台"><span>露台／平台</span></label>
+              <label class="tick"><input type="checkbox" name="space" value="雜物房／儲物"><span>雜物房／儲物</span></label>
+              <label class="tick"><input type="checkbox" name="space" value="走廊／樓梯"><span>走廊／樓梯</span></label>
+              <label class="tick"><input type="checkbox" name="space" value="全店／全層"><span>全店／全層</span></label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div class="group-title"><span>04</span>工程項目（可多選，最少一項）*</div>
+            <div class="ticks">
+              <label class="tick"><input type="checkbox" name="scope" value="拆牆／改間隔"><span>拆牆／改間隔</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="全屋水電重做"><span>全屋水電重做</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="局部電位／燈位"><span>局部電位／燈位</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="來去水／水喉"><span>來去水／水喉</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="泥水鋪磚"><span>泥水鋪磚</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="木工／天花"><span>木工／天花</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="地板鋪設"><span>地板鋪設</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="油漆／批盪"><span>油漆／批盪</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="門窗更換"><span>門窗更換</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="訂造傢俬"><span>訂造傢俬</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="廚櫃訂造／檯面"><span>廚櫃訂造／檯面</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="冷氣／分體機"><span>冷氣／分體機</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="窗簾路軌／燈具"><span>窗簾路軌／燈具</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="淘寶代購"><span>淘寶代購</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="上樓安裝"><span>上樓安裝</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="局部維修／執漏"><span>局部維修／執漏</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="驗收後執漏"><span>驗收後執漏</span></label>
+              <label class="tick"><input type="checkbox" name="scope" value="未確定，想先諮詢"><span>未確定，想先諮詢</span></label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div class="group-title"><span>05</span>設計與物料偏好</div>
+            <label class="group-label">風格偏好（可多選）</label>
+            <div class="ticks">
+              <label class="tick"><input type="checkbox" name="style" value="現代簡約"><span>現代簡約</span></label>
+              <label class="tick"><input type="checkbox" name="style" value="日式無印"><span>日式無印</span></label>
+              <label class="tick"><input type="checkbox" name="style" value="北歐"><span>北歐</span></label>
+              <label class="tick"><input type="checkbox" name="style" value="輕奢"><span>輕奢</span></label>
+              <label class="tick"><input type="checkbox" name="style" value="工業風"><span>工業風</span></label>
+              <label class="tick"><input type="checkbox" name="style" value="法式／奶油風"><span>法式／奶油風</span></label>
+              <label class="tick"><input type="checkbox" name="style" value="港式實用"><span>港式實用</span></label>
+              <label class="tick"><input type="checkbox" name="style" value="日後再決定"><span>日後再決定</span></label>
+            </div>
+            <div class="f-row" style="margin-top:16px">
+              <div class="field"><label for="f-3d">3D 效果圖</label>
+                <select id="f-3d" name="draw3d"><option value="">需要（按空間收費，會先報價）</option><option>不需要，睇家具圖就夠</option><option>已有 3D 圖</option></select>
+              </div>
+              <div class="field"><label for="f-floor-mat">地板物料</label>
+                <select id="f-floor-mat" name="floor_mat">
+                  <option value="">未決定</option><option>木紋磚</option><option>實木／複合地板</option><option>膠地板（SPC）</option><option>無縫石／雲石</option><option>保留現有地板</option>
+                </select>
+              </div>
+            </div>
+            <div class="f-row">
+              <div class="field"><label for="f-wall-mat">牆身物料</label>
+                <select id="f-wall-mat" name="wall_mat">
+                  <option value="">未決定</option><option>乳膠漆</option><option>牆紙</option><option>木飾面／格柵</option><option>藝術漆／微水泥</option><option>瓷磚</option>
+                </select>
+              </div>
+              <div class="field"><label for="f-counter">廚櫃檯面</label>
+                <select id="f-counter" name="counter">
+                  <option value="">未決定</option><option>石英石</option><option>無縫石</option><option>不銹鋼</option><option>木質檯面</option>
+                </select>
+              </div>
+            </div>
+            <div class="f-row">
+              <div class="field"><label for="f-door">門款</label>
+                <select id="f-door" name="door">
+                  <option value="">未決定</option><option>保留現有門</option><option>更換木門</option><option>隱藏門／穀倉門</option><option>玻璃門</option>
+                </select>
+              </div>
+              <div class="field"><label for="f-colour">顏色取向</label>
+                <select id="f-colour" name="colour">
+                  <option value="">未決定</option><option>淺色／白色系</option><option>暖木色系</option><option>灰色／水泥色系</option><option>深色／胡桃木</option><option>彩色牆／跳色</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div class="group-title"><span>06</span>預算與時間</div>
+            <div class="f-row">
+              <div class="field"><label for="f-budget">預算範圍</label>
+                <select id="f-budget" name="budget">
+                  <option value="">未確定</option>
+                  <option>3 萬以下</option><option>3–5 萬</option><option>5–8 萬</option>
+                  <option>8–12 萬</option><option>12–20 萬</option><option>20–30 萬</option>
+                  <option>30–50 萬</option><option>50–80 萬</option><option>80 萬以上</option>
+                </select>
+              </div>
+              <div class="field"><label for="f-start">期望開工</label>
+                <select id="f-start" name="start">
+                  <option value="">未確定</option>
+                  <option>兩星期內</option><option>一個月內</option><option>兩至三個月</option><option>半年內</option><option>未有計劃</option>
+                </select>
+              </div>
+            </div>
+            <div class="f-row">
+              <div class="field"><label for="f-measure">希望度尺日期</label><input id="f-measure" name="measure_date" type="date"></div>
+              <div class="field"><label for="f-finish">希望完工日期</label><input id="f-finish" name="finish_date" type="date"></div>
+            </div>
+            <div class="f-row">
+              <div class="field"><label for="f-visit">方便度尺時段</label>
+                <select id="f-visit" name="visit">
+                  <option value="">都可以</option>
+                  <option>平日日間</option><option>平日晚上 6 時後</option><option>週六</option><option>週日</option>
+                </select>
+              </div>
+              <div class="field"><label for="f-deadline">期限要求</label>
+                <select id="f-deadline" name="deadline">
+                  <option value="">無特別要求</option>
+                  <option>有硬性日期（會在備註寫）</option><option>希望三個月內</option><option>希望半年內</option>
+                </select>
+              </div>
+            </div>
+            <div class="f-row">
+              <div class="field"><label for="f-clear">舊傢俬／雜物清運</label>
+                <select id="f-clear" name="clear">
+                  <option value="">未確定</option>
+                  <option>需要，一併報價</option><option>不需要，自行處理</option>
+                </select>
+              </div>
+              <div class="field"><label for="f-sample">到屯門門市看樣板</label>
+                <select id="f-sample" name="sample">
+                  <option value="">未確定</option>
+                  <option>想約時間到店</option><option>不需要</option>
+                </select>
+              </div>
+            </div>
+            <div class="f-row">
+              <div class="field"><label for="f-pm">工程期間是否需要入住</label>
+                <select id="f-pm" name="living">
+                  <option value="">未確定</option><option>會繼續居住</option><option>會遷出</option><option>有租客要配合</option>
+                </select>
+              </div>
+              <div class="field"><label for="f-park">貨車／搬運限制</label>
+                <select id="f-park" name="parking">
+                  <option value="">未確定</option><option>可泊車上樓</option><option>需走廊搬運</option><option>需管理處登記</option><option>村屋／無電梯</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <div class="group-title"><span>07</span>補充說明</div>
+            <div class="field"><label for="f-note">其他要求或特別情況</label><textarea id="f-note" name="note" placeholder="例如：樓上有滲水、想保留部分舊櫃、需要配合租客時間、想睇代購梳化……"></textarea></div>
+            <div class="f-row">
+              <div class="field"><label for="f-ref">從哪裡知道我們</label>
+                <select id="f-ref" name="ref">
+                  <option value="">未指定</option>
+                  <option>Google 搜尋</option><option>Facebook / Instagram</option><option>朋友介紹</option><option>路過門市</option><option>其他</option>
+                </select>
+              </div>
+              <div class="field"><label for="f-urgent">回覆時間要求</label>
+                <select id="f-urgent" name="urgent">
+                  <option value="">一般（24 小時內）</option>
+                  <option>是，請即日聯絡</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
           <button type="submit" class="btn btn-gold">
             <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
             傳送到 WhatsApp
           </button>
-          <div class="form-ok" id="ok">已為你準備好 WhatsApp 訊息，請在對話視窗按「發送」。如未自動開啟，可直接致電 +852 6570 9697。</div>
+          <div class="form-ok" id="ok">已為你準備好 WhatsApp 訊息（已按聯絡／單位／空間／工程／物料／預算分組列出），請在對話視窗按「發送」。如未自動開啟，可直接致電 +852 6580 0856。</div>
           <p class="form-note">你的資料只用作聯絡及報價，不會轉交第三方或用於推銷。</p>
         </form>
       </div>
     </div>
+
   </div>
 </section>
 
@@ -955,10 +1355,10 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
       <div class="f-col f-contact">
         <h5>聯絡我們</h5>
         <ul>
-          <li><a href="tel:+85265709697"><b>+852 6570 9697</b></a></li>
+          <li><a href="tel:+85265800856"><b>+852 6580 0856</b></a></li>
           <li><a href="#" data-wa="">WhatsApp：+852 6570 9697</a></li>
           <li><a href="mailto:hkelegant852@gmail.com">hkelegant852@gmail.com</a></li>
-          <li>新界屯門石排頭路5號<br>偉昌工業中心地下 I 鋪</li>
+          <li>新界屯門石排頭路5號 偉昌工業中心地下 I 鋪<br>（石排輕鐵站對面）</li>
           <li>週一至週六 09:00–19:00<br>週日 10:00–17:00</li>
         </ul>
       </div>
@@ -979,7 +1379,7 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
 
 <!-- 手機底部操作條 -->
 <div class="mobile-bar">
-  <a href="tel:+85265709697"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5c0-1 1-2 2-2h2l2 5-2 2a12 12 0 0 0 6 6l2-2 5 2v2c0 1-1 2-2 2a16 16 0 0 1-16-16Z"/></svg>致電</a>
+  <a href="tel:+85265800856"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5c0-1 1-2 2-2h2l2 5-2 2a12 12 0 0 0 6 6l2-2 5 2v2c0 1-1 2-2 2a16 16 0 0 1-16-16Z"/></svg>致電</a>
   <a href="#" data-wa="你好，我想查詢裝修服務。"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>WhatsApp</a>
   <a class="main" href="#book"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>預約度尺</a>
 </div>
@@ -990,6 +1390,7 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
   <div class="drawer-panel">
     <div class="top"><b style="font-family:var(--serif);letter-spacing:.12em;font-size:17px">雅緻全屋定製</b><button class="x" data-close aria-label="關閉">×</button></div>
     <a href="#services">服務項目</a>
+    <a href="#factory">廠家直銷</a>
     <a href="#taobao">淘寶代購</a>
     <a href="#works">案例作品</a>
     <a href="#process">服務流程</a>
@@ -997,7 +1398,7 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
     <a href="#faq">常見問題</a>
     <a href="#book">聯絡及預約</a>
     <a href="#" class="btn btn-gold" data-wa="你好，我想預約免費上門度尺。">WhatsApp 即時查詢</a>
-    <a href="tel:+85265709697" class="btn btn-line" style="margin-top:10px">致電 +852 6570 9697</a>
+    <a href="tel:+85265800856" class="btn btn-line" style="margin-top:10px">致電 +852 6580 0856</a>
   </div>
 </div>
 
@@ -1101,23 +1502,70 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
   },{threshold:.5});
   counters.forEach(function(c){co.observe(c)});
 
-  // 預約表單 → WhatsApp
+  // 預約表單 → WhatsApp（分段訊息）
   var form=document.getElementById('bookform');
   form.addEventListener('submit',function(e){
     e.preventDefault();
     var d=new FormData(form),g=function(k){return (d.get(k)||'').toString().trim()};
-    if(!g('name')||!g('tel')||!g('area')||!g('type')){
-      alert('請填寫稱呼、電話、地區及服務類型，方便我們安排。');return;
+    var scopes=d.getAll('scope'),styles=d.getAll('style'),spaces=d.getAll('space');
+    if(!g('name')||!g('tel')){
+      alert('請填寫稱呼及聯絡電話。');return;
     }
-    var msg='【雅緻預約查詢】\n'
-      +'稱呼：'+g('name')+'\n'
-      +'電話：'+g('tel')+'\n'
-      +'地區：'+g('area')+'\n'
-      +'服務：'+g('type')+'\n'
-      +(g('size')?'面積：'+g('size')+'\n':'')
-      +(g('budget')?'預算：'+g('budget')+'\n':'')
-      +(g('note')?'備註：'+g('note')+'\n':'')
-      +'（想預約免費上門度尺）';
+    if(g('tel').replace(/[^0-9]/g,'').length<8){
+      alert('電話號碼似乎不夠 8 位，請再檢查。');return;
+    }
+    if(!g('area')||!g('unit')){
+      alert('請選擇所屬地區及單位類型。');return;
+    }
+    if(scopes.length===0){
+      alert('請最少揀一項工程項目（可揀「未確定，想先諮詢」）。');return;
+    }
+    var sizeTxt=g('size')?(g('size')+' '+(g('size_unit')||'呎')):'';
+    var L=['【雅緻 · 預約免費上門度尺】','','〔聯絡〕',
+      '稱呼：'+g('name'),'電話：'+g('tel')];
+    if(g('wa'))L.push('WhatsApp：'+g('wa'));
+    if(g('email'))L.push('電郵：'+g('email'));
+    if(g('contact'))L.push('偏好聯絡：'+g('contact'));
+    if(g('who'))L.push('決策人：'+g('who'));
+    L.push('','〔單位〕','地區：'+g('area'));
+    if(g('estate'))L.push('屋苑／大廈：'+g('estate'));
+    L.push('單位類型：'+g('unit'));
+    if(g('age'))L.push('樓齡：'+g('age'));
+    if(sizeTxt)L.push('實用面積：'+sizeTxt);
+    if(g('room'))L.push('間隔：'+g('room'));
+    if(g('floor'))L.push('樓層：'+g('floor'));
+    if(g('view'))L.push('座向／景觀：'+g('view'));
+    if(g('balcony'))L.push('露台／平台：'+g('balcony'));
+    if(g('kit_qty'))L.push('廚房數量：'+g('kit_qty'));
+    if(g('bath_qty'))L.push('浴室數量：'+g('bath_qty'));
+    if(g('status'))L.push('現況：'+g('status'));
+    if(g('plan'))L.push('現有圖紙：'+g('plan'));
+    if(spaces.length)L.push('','〔空間範圍〕',spaces.join('、'));
+    L.push('','〔工程項目〕',scopes.join('、'));
+    var desig=[];
+    if(styles.length)desig.push('風格：'+styles.join('、'));
+    if(g('draw3d'))desig.push('3D 圖：'+g('draw3d'));
+    if(g('floor_mat'))desig.push('地板：'+g('floor_mat'));
+    if(g('wall_mat'))desig.push('牆身：'+g('wall_mat'));
+    if(g('counter'))desig.push('廚櫃檯面：'+g('counter'));
+    if(g('door'))desig.push('門款：'+g('door'));
+    if(g('colour'))desig.push('顏色取向：'+g('colour'));
+    if(desig.length)L.push('','〔設計與物料〕',desig.join('\n'));
+    L.push('','〔預算與時間〕');
+    if(g('budget'))L.push('預算：'+g('budget'));
+    if(g('start'))L.push('期望開工：'+g('start'));
+    if(g('measure_date'))L.push('希望度尺日期：'+g('measure_date'));
+    if(g('finish_date'))L.push('希望完工日期：'+g('finish_date'));
+    if(g('visit'))L.push('方便度尺時段：'+g('visit'));
+    if(g('deadline'))L.push('期限要求：'+g('deadline'));
+    if(g('clear'))L.push('舊傢俬清運：'+g('clear'));
+    if(g('sample'))L.push('到店看樣板：'+g('sample'));
+    if(g('living'))L.push('工程期間入住：'+g('living'));
+    if(g('parking'))L.push('貨車／搬運：'+g('parking'));
+    if(g('ref'))L.push('','來源：'+g('ref'));
+    if(g('urgent'))L.push('回覆要求：'+g('urgent'));
+    if(g('note'))L.push('','備註：'+g('note'));
+    var msg=L.join('\n');
     document.getElementById('ok').classList.add('show');
     window.open(WA+'?text='+encodeURIComponent(msg),'_blank');
   });
@@ -1131,7 +1579,7 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
   "name":"雅緻全屋定製",
   "alternateName":"Elegant HK",
   "image":"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/VIwbbbLr2olHSDxOYkocnsRvnUd",
-  "telephone":"+852-6570-9697",
+  "telephone":"+852-6580-0856",
   "email":"hkelegant852@gmail.com",
   "url":"https://www.hkelegant.top/",
   "priceRange":"HK$",
