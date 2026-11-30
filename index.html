@@ -442,6 +442,138 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
 .drawer-panel .x{width:38px;height:38px;border:1px solid var(--line);background:#fff;border-radius:9px;font-size:19px;cursor:pointer}
 .drawer-panel a{padding:13px 4px;border-bottom:1px solid var(--line);font-size:15px;letter-spacing:.04em}
 .drawer-panel .btn{margin-top:16px}
+
+/* ---------- 手機端專項優化（≤720px） ---------- */
+.book-cta{display:none}
+@media (max-width:720px){
+  :root{--pad:18px}
+  body{font-size:15px;line-height:1.8;-webkit-tap-highlight-color:transparent}
+  section[id],#bookform{scroll-margin-top:66px}
+
+  /* 頂部資訊條：可讀、可換行 */
+  .topbar{font-size:11.5px;letter-spacing:.02em}
+  .topbar .wrap{min-height:0;padding-top:7px;padding-bottom:7px;justify-content:center}
+  .topbar-left{justify-content:center;line-height:1.5;gap:6px;text-align:center}
+  .topbar-left .dot{width:5px;height:5px}
+
+  /* 導航：矮一點、字細一點，避免擠 */
+  header .nav{height:60px;gap:8px}
+  .brand{gap:8px}
+  .brand svg{width:32px;height:32px}
+  .brand-txt b{font-size:17px;letter-spacing:.1em}
+  .brand-txt span{font-size:8px;letter-spacing:.2em;margin-top:3px}
+  .nav-cta{gap:8px}
+  .nav-cta .btn-gold{height:38px;padding:0 13px;font-size:13px;letter-spacing:.02em}
+  .burger{width:38px;height:38px;border-radius:9px}
+
+  /* 首屏：標題收斂、按鈕等寬、統計格好讀 */
+  .hero .wrap{padding-top:40px;padding-bottom:42px}
+  .hero h1{font-size:clamp(27px,7.4vw,33px);line-height:1.32}
+  .hero .eyebrow{font-size:10.5px;letter-spacing:.1em;line-height:1.7;gap:8px;margin-bottom:12px;align-items:flex-start}
+  .hero .eyebrow::before{width:16px;flex:0 0 auto;margin-top:11px}
+  .hero-sub{font-size:14px;line-height:1.85;margin-top:16px}
+  .hero-btns{flex-direction:column;gap:10px;margin-top:24px}
+  .hero-btns .btn{width:100%;height:50px;font-size:14.5px}
+  .hero-stats{margin-top:30px;padding-top:18px;gap:16px 0}
+  .hero-stats b{font-size:26px}
+  .hero-stats span{font-size:10.5px;letter-spacing:.06em}
+
+  /* 信任帶：2×2 對齊，不再出現「廠家直 銷」斷字 */
+  .trustband .inner{display:grid;grid-template-columns:1fr 1fr}
+  .trustband .item{font-size:11.5px;letter-spacing:0;padding:13px 8px;gap:6px;line-height:1.45;justify-content:center;white-space:nowrap}
+  .trustband .item:nth-child(2n){border-right:0}
+  .trustband .item:nth-child(n+3){border-top:1px solid rgba(255,255,255,.08)}
+  .trustband .item svg{width:13px;height:13px}
+
+  /* 版塊節奏：縮短總長度 */
+  section{padding:44px 0}
+  .sec-head{gap:10px;margin-bottom:22px}
+  .sec-title{font-size:clamp(21px,5.7vw,28px);line-height:1.35}
+  .sec-sub{font-size:14px;line-height:1.85;margin-top:10px}
+  .eyebrow{font-size:11px;letter-spacing:.16em;margin-bottom:12px}
+  .eyebrow::before{width:18px}
+
+  /* 案例：方圖＋小字說明，避免說明壓住整張圖 */
+  .filters{gap:7px;margin-bottom:20px}
+  .chip{padding:11px 17px;font-size:13px;min-height:42px}
+  .gal{gap:8px}
+  .gal figure{border-radius:12px;aspect-ratio:1/1}
+  .gal figcaption{padding:34px 10px 9px;gap:1px}
+  .gal figcaption b{font-size:12.5px;letter-spacing:.02em;line-height:1.35}
+  .gal figcaption span{font-size:10px;line-height:1.35;letter-spacing:0}
+
+  /* 表單：16px 防 iOS 自動放大、行距收緊 */
+  .form-card{padding:16px 14px;border-radius:14px}
+  .form-card h3{font-size:18px}
+  .form-card .hint{font-size:12px;margin-bottom:14px}
+  .form-card .btn{height:50px;font-size:14.5px}
+  .form-group{padding-top:14px}
+  .group-title{margin-bottom:10px}
+  .field{gap:5px;margin-bottom:9px}
+  .field label{font-size:11.5px;letter-spacing:.06em}
+  .field input,.field select,.field textarea{font-size:16px;padding:11px 13px;border-radius:10px;min-height:46px}
+  .field textarea{min-height:80px}
+  .ticks{gap:6px}
+  .tick span{font-size:11.5px;padding:9px 11px}
+
+  /* 聯絡區：先給「直接填表」入口 */
+  .book-cta{display:inline-flex;width:100%;height:46px;margin-top:14px}
+  .book-info p{font-size:14px;margin-bottom:0}
+  .info-list{gap:10px;margin-top:18px}
+  .info{padding:14px;gap:12px;border-radius:11px}
+  .info-ico{width:32px;height:32px}
+  .info strong{font-size:14.5px}
+  .info span{font-size:12px}
+  .map-wrap{min-height:210px}
+  .map-chip{left:10px;top:10px;font-size:11px;padding:8px 12px;gap:6px}
+  .map-chip svg{width:13px;height:13px}
+  .map-side{padding:12px 13px 14px}
+  .map-side p{font-size:12.5px;margin-bottom:14px}
+  .map-side .btn{width:100%;height:44px}
+
+  /* FAQ */
+  .faq-q{padding:16px;font-size:14px;gap:12px}
+  .faq-a p{padding:0 16px 18px;font-size:13.5px}
+
+  /* 頁腳：緊湊，留足底部條空間 */
+  footer.site{padding-top:40px;padding-bottom:80px;font-size:13px}
+  .f-grid{gap:24px;padding-bottom:26px}
+  .f-brand p{font-size:12.5px;max-width:none}
+  .f-col h5{margin-bottom:12px}
+  .f-col ul{gap:7px}
+  .f-col li,.f-col a{font-size:12.5px}
+  .f-bottom{gap:4px;font-size:11px}
+  .f-seo{font-size:10.5px;line-height:1.8}
+  .f-seo span{color:rgba(243,234,224,.45)}
+
+  /* 燈箱 */
+  .lb{padding:14px}
+  .lb img{max-height:76vh;border-radius:8px}
+  .lb .cap{font-size:12px;padding:0 18px;bottom:18px}
+  .lb .x{width:40px;height:40px;right:12px;top:12px}
+
+  /* 底部工具條：金色 CTA，觸控高度足夠 */
+  .mobile-bar{box-shadow:0 -10px 26px -18px rgba(40,28,18,.45);grid-template-columns:1fr 1fr 1.15fr;padding:7px 8px calc(7px + env(safe-area-inset-bottom))}
+  .mobile-bar a{font-size:11px;letter-spacing:.04em;padding:4px 0;min-height:50px;gap:2px}
+  .mobile-bar a svg{width:19px;height:19px}
+  .mobile-bar a.main{background:var(--gold);box-shadow:0 8px 18px -12px rgba(150,110,60,.95)}
+  .mobile-bar a.main svg{color:#fff}
+
+  /* 選單抽屜 */
+  .drawer-panel{width:min(88vw,330px);padding:18px}
+  .drawer-panel a{padding:14px 4px;font-size:15px}
+  .drawer-panel .x{width:40px;height:40px}
+}
+
+/* 更窄機（≤380px）再收一檔 */
+@media (max-width:380px){
+  .brand-txt b{font-size:16px}
+  .brand-txt span{font-size:7.5px}
+  .nav-cta .btn-gold{font-size:12px;padding:0 11px}
+  .hero-btns .btn{font-size:14px}
+  .hero-stats b{font-size:23px}
+  .trustband .item{font-size:11px;padding:12px 6px}
+}
 </style>
 </head>
 <body>
@@ -953,6 +1085,7 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
         <div class="eyebrow">聯絡及預約</div>
         <h2>講兩句，我們就上門</h2>
         <p>留下聯絡方式與單位資料，我們會於 24 小時內回覆，安排免費上門度尺及報價。急件亦可直接 WhatsApp 或致電。</p>
+        <a class="btn btn-gold btn-sm book-cta" href="#bookform">直接填表預約 · 約兩分鐘 →</a>
         <div class="info-list">
           <a class="info" href="#" data-wa="你好，我想預約免費上門度尺。">
             <span class="info-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></span>
@@ -987,7 +1120,7 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
         </div>
       </div>
 
-      <div class="form-card">
+      <div class="form-card" id="bookform">
         <h3>預約免費上門度尺</h3>
         <p class="hint">分七組填寫，約兩分鐘。填得越細，第一次報價就越接近真實；完成後按「傳送到 WhatsApp」，內容會自動整理成分段訊息。</p>
         <form id="bookform" novalidate>
@@ -1381,7 +1514,7 @@ footer.site{background:var(--ink);color:rgba(243,234,224,.66);padding:clamp(52px
 <div class="mobile-bar">
   <a href="tel:+85265800856"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5c0-1 1-2 2-2h2l2 5-2 2a12 12 0 0 0 6 6l2-2 5 2v2c0 1-1 2-2 2a16 16 0 0 1-16-16Z"/></svg>致電</a>
   <a href="#" data-wa="你好，我想查詢裝修服務。"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>WhatsApp</a>
-  <a class="main" href="#book"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>預約度尺</a>
+  <a class="main" href="#bookform"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="15" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></svg>預約度尺</a>
 </div>
 
 <!-- 選單抽屜 -->
